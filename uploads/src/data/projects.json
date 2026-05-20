@@ -1,0 +1,57 @@
+[
+  {
+    "id": "p1",
+    "title": "Agricultural Crop Recommendations based on Productivity and Season",
+    "short": "A smart web-based recommendation system that analyzes agricultural data to suggest suitable crops based on farming conditions and productivity factors.",
+    "description": "Designed a smart agricultural assistance system focused on simplifying crop planning and selection. The application analyzes farm-related information through an intuitive web interface and delivers optimized crop suggestions tailored to specific conditions. It acts as a decision-support tool for improving cultivation strategy and enhancing agricultural productivity.",
+    "keyFeatures": [
+      "Smart crop recommendation engine",
+      "User-friendly dashboard",
+      "Efficient agricultural data processing",
+      "Secure login and signup",
+      "Responsive Web Interface"
+    ],
+    "image": "/images/Agri Home.png",
+    "outputImage": "/images/Csv Agri.png",
+    "outputImage2": "/images/Agri Result.png",
+    "outputImage3": "/images/Agri History.png",
+    "technologies": ["Python", "Flask", "HTML", "CSS","JavaScript","Bootstrap","SQLite","Pandas"]
+  },
+  {
+    "id": "p2",
+    "title": "Crop Yield Prediction of Indian Agriculture Using Machine Learning",
+    "short": "A machine learning-powered web application that predicts crop yield using historical agricultural data and helps optimize farming decisions.",
+    "description": "Crop Yield Prediction of Indian Agriculture Using Machine Learning is a Machine Learning web application developed to predict agricultural crop yield using machine learning techniques and historical farming data. The system analyzes important parameters such as state, district, crop type, season, area, and year to generate accurate predictions. Built with a responsive and user-friendly interface, it provides interactive visualizations, analytical insights, and data-driven recommendations to support smarter agricultural planning and improve decision-making for farmers and agricultural stakeholders.",
+    "keyFeatures": [
+      "Crop yield prediction based on multiple agricultural factors",
+      "Historical crop analysis and trend visualization",
+      "User authentication and secure login system",
+      "CSV dataset upload and validation",
+      "Interactive prediction dashboard",
+      "Responsive homepage and result interface",
+      "Real-time analytical insights",
+      "State and district-wise crop analysis"
+    ],
+    "image": "/images/Crop Home Page.png",
+    "outputImage": "/images/crop Weather.png",
+    "outputImage2": "/images/crop Result.png",
+    "outputImage3": "/images/crop Result2.png",
+    "technologies":  ["Python", "Flask", "HTML", "CSS","JavaScript","SQLite","SQLAlchemy","Scikit-learn","Pandas","NumPy","Matplotlib","Seaborn","Chart.js","Jinja2","Flask-Login","Flask-WTF","Machine Learning algorithms including Random Forest Regression for predictive analysis"]
+  },
+  {
+    "id": "p3",
+    "title": "Portfolio CMS Lite",
+    "short": "Static portfolio with optional secure resume API.",
+    "description": "Dark theme portfolio; resume image sirf admin API key se update ho sakti hai.",
+    "keyFeatures": [
+      "Static portfolio display",
+      "Admin-only resume updates",
+      "Secure image upload using API",
+      "Responsive theme support"
+    ],
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=80",
+    "outputImage": "https://images.unsplash.com/photo-1517180102446-f3ece451e9d8?w=1200&q=80",
+    "technologies": ["Express", "Multer", "React Router"],
+    "disabled": true
+  }
+]

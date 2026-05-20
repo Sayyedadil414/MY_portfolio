@@ -1,0 +1,44 @@
+[
+  {
+    "id": "c1",
+    "title": "CODE-A-THON 2023",
+    "year": "2023",
+    "image": "/images/Code-2-thon.jpeg"
+  },
+  {
+    "id": "c2",
+    "title": "I have been certified in \"ANDROID DEVELOPER\" by Google \nEduskills & AICTE.",
+    "year": "July-September 2024",
+    "image": "/images/Android Dev.png"
+  },
+  {
+    "id": "c3",
+    "title": "I have been certified in \"PYTHON DEVELOPER\" by \nEduskills & AICTE.",
+    "year": "October-December 2024",
+    "image": "/images/Python Full Stack Developer.png"
+  },
+  {
+    "id": "c4",
+    "title": "Poster Competition ",
+    "year": "March 2024",
+    "image": "/images/Brainwise Certificate.png"
+  },
+  {
+    "id": "c5",
+    "title": "Compresive Study of Abdroid Chatbot",
+    "year": "February 2024",
+    "image": "/images/Android Chabot.png"
+  },
+  {
+    "id": "c6",
+    "title": "IJNRD Certificate for Research Paper Publication",
+    "year": "May 2025",
+    "image": "/images/IJNRD certificate.png"
+  },
+  {
+    "id": "c7",
+    "title": "Mern Stack Developer Internship Certificate",
+    "year": "January-July 2025",
+    "image": "/images/Internship Certificate.jpeg"
+  }
+]

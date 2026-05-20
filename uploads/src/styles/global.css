@@ -1,0 +1,90 @@
+:root {
+  color-scheme: dark;
+  --bg-deep: #050508;
+  --bg-panel: #0c0c10;
+  --bg-elevated: #12121a;
+  --border: #1f1f2a;
+  --text: #e8e8ef;
+  --text-muted: #9898a8;
+  --accent: #5eead4;
+  --accent-dim: #2dd4bf33;
+  --accent-glow: rgba(94, 234, 212, 0.35);
+  --danger: #f87171;
+  --radius: 14px;
+  --radius-sm: 10px;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+  --sidebar-w: 200px;
+  --transition: 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg-deep);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--text);
+}
+
+.inline {
+  background: var(--bg-elevated);
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  font-size: 0.85em;
+}
+
+.pageHead h1 {
+  margin: 0 0 0.5rem;
+}
+
+.pageHead .muted {
+  margin: 0;
+  max-width: 62ch;
+}
+
+.muted {
+  color: var(--text-muted);
+}

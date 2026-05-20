@@ -1,0 +1,180 @@
+.resumePage {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.banner {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+
+.banner--soft {
+  background: #1a1510;
+  border: 1px solid #3a3020;
+  color: #e7d9c4;
+}
+
+.resumeFrame {
+  margin: 0;
+  padding: 1rem;
+  overflow: visible;
+  /* allow the resume preview to expand naturally so users don't need inner scrolling */
+  max-height: none;
+}
+
+.resumeFrame:hover {
+  border-color: #2a3230;
+}
+
+.resumeImg--dim {
+  max-height: 320px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.resumeFallback {
+  display: grid;
+  gap: 1rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.resumeFallback a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.resumeFallback a:hover {
+  color: #99f6e4;
+}
+
+.resumeAdminCard,
+.resumeForm {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.resumeAdminCard {
+  background: var(--bg-panel);
+}
+
+.resumeForm__head h2 {
+  margin: 0 0 0.25rem;
+}
+
+.resumeForm__head .muted {
+  margin: 0;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.field input[type="password"],
+.field input[type="file"] {
+  padding: 0.65rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--text);
+}
+
+.field input[type="file"] {
+  cursor: pointer;
+}
+
+.field input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.btn {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid #2f4a44;
+  background: linear-gradient(135deg, var(--accent), #34d399);
+  color: #04100d;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 28px var(--accent-glow);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn--danger {
+  background: transparent;
+  color: var(--danger);
+  border-color: #5c2a2a;
+}
+
+.btn--danger:hover:not(:disabled) {
+  background: #2a1010;
+  box-shadow: none;
+}
+
+.resumeActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.resumeStatus {
+  margin: 0;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+}
+
+.resumeImg {
+  width: 100%;
+  height: auto;
+  /* increase visible resume height */
+  min-height: 1200px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.resumePdf {
+  min-height: 1200px;
+  height: auto;
+}
+
+.resumeImg:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.resumeImg.resumeImg--dim {
+  max-height: 320px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+@media (max-width: 860px) {
+  .resumeFrame {
+    max-height: none;
+  }
+
+  .resumeImg {
+    /* smaller min-height for mobile */
+    min-height: 540px;
+  }
+}
+
